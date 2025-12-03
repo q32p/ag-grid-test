@@ -1,0 +1,41 @@
+@import 'bootstrap/scss/bootstrap';
+
+:root {
+    color-scheme: light dark;
+}
+
+/*
+@media (prefers-color-scheme: light) {
+    body {
+        --bs-body-color: black;
+        -bs-body-bg: white;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        --bs-body-color: white;
+        --bs-body-bg: black;
+    }
+}
+*/
+:root {
+    --bs-body-color: black;
+    --bs-body-bg: white;
+    --app-border-color: #EEE;
+    --app-progress-color: black;
+}
+
+[data-color-scheme="dark"] {
+    --bs-body-color: white;
+    --bs-body-bg: black;
+    --app-border-color: #222;
+    --app-progress-color: white;
+}
+
+[data-color-scheme="monokai"] {
+    --bs-body-color: green;
+    --bs-body-bg: black;
+    --app-border-color: #222;
+    --app-progress-color: green;
+}

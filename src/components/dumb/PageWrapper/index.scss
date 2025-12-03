@@ -1,0 +1,13 @@
+.PageWrapper {
+    height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    padding: 1rem;
+}
+
+.PageWrapper__Content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
